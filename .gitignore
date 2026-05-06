@@ -1,0 +1,11 @@
+.streamlit/secrets.toml
+__pycache__/
+*.csv
+*.pyc
+.env
+archive.zip
+aws_data/
+venv/
+.vscode/
+node_modules/
+*.docx

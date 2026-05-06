@@ -1,0 +1,11 @@
+pandas
+numpy
+statsmodels
+scikit-learn
+matplotlib
+seaborn
+streamlit
+scipy
+plotly
+boto3
+python-dotenv
